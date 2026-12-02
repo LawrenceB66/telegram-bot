@@ -927,8 +927,9 @@ def run():
                 # ==================================================
 
                 rvol_data = calculate_rvol(
-                    bars
-                )
+                    bars,
+                   interval_diagnostics=True,
+               )
 
                 volume = (
                     rvol_data[
